@@ -1,0 +1,290 @@
+/* Página inicial (redesenho de 2026-11). Carregado depois de site.css, que continua dando a base,
+   os botões e o rodapé; ajuda.html e privacidade.html seguem só com site.css.
+   Sem backdrop-filter e sem filter em elementos grandes ou fixos (ver CLAUDE.local.md). */
+
+.home {
+  --home-navy: var(--color-navy, #001d63);
+  --home-ink: #0d1321;
+  --home-body: #334155;
+  --home-teal: #2fc7cc;
+  --home-teal-ink: #0e7c80;
+  --home-tint: #effafa;
+  background: #ffffff;
+  color: var(--home-ink);
+}
+
+/* Botão principal em azul-marinho: branco sobre ciano não tinha contraste para leitura. */
+.home .button-primary {
+  background: var(--home-navy);
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 29, 99, 0.18);
+}
+
+.home .button-primary:hover,
+.home .button-primary:focus-visible {
+  background: #00134a;
+}
+
+/* Cabeçalho: logo à esquerda, seções no meio, contato à direita. */
+.home-header {
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 72px;
+}
+
+.home-brand img {
+  width: 140px;
+  height: auto;
+}
+
+.home-nav {
+  margin-left: auto;
+  color: var(--home-body);
+}
+
+.home-header-cta {
+  min-height: 2.6rem;
+  font-size: 0.92rem;
+}
+
+/* Topo */
+.home-hero {
+  padding: 4.5rem 0 3.5rem;
+  background: linear-gradient(180deg, var(--home-tint) 0%, #ffffff 100%);
+}
+
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.home-eyebrow {
+  margin-bottom: 0.9rem;
+  color: var(--home-teal-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home-hero h1 {
+  color: var(--home-navy);
+  font-size: clamp(2.3rem, 4.6vw, 3.9rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.home-lead {
+  max-width: 36rem;
+  margin-top: 1.25rem;
+  color: var(--home-body);
+  font-size: 1.12rem;
+  line-height: 1.65;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 2rem;
+}
+
+.home-link {
+  color: var(--home-navy);
+  font-weight: 700;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+  color: var(--home-teal-ink);
+}
+
+.home-hero-figure img {
+  width: 100%;
+}
+
+/* Seções */
+.home-section {
+  padding: 5rem 0;
+}
+
+.home-heading {
+  max-width: 44rem;
+  margin-bottom: 2.75rem;
+}
+
+.home-heading h2,
+.home-contact h2 {
+  color: var(--home-navy);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.home-heading p:not(.home-eyebrow) {
+  margin-top: 1rem;
+  color: var(--home-body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Perguntas, em três grupos */
+.home-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.home-group {
+  position: relative;
+  padding: 2rem 1.75rem 1.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #ffffff;
+}
+
+.home-group-mascot {
+  width: auto;
+  height: 88px;
+  margin-bottom: 1rem;
+}
+
+.home-group h3 {
+  margin-bottom: 1rem;
+  color: var(--home-teal-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home-group dt {
+  color: var(--home-navy);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.home-group dd {
+  margin: 0.35rem 0 1.25rem;
+  color: var(--home-body);
+  line-height: 1.55;
+}
+
+.home-group dd:last-child {
+  margin-bottom: 0;
+}
+
+/* Como trabalhamos: faixa escura */
+.home-section-dark {
+  background: var(--home-navy);
+  color: #e2e8f0;
+}
+
+.home-section-dark .home-eyebrow {
+  color: var(--home-teal);
+}
+
+.home-section-dark .home-heading h2 {
+  color: #ffffff;
+}
+
+.home-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.home-pillars > div {
+  padding-top: 1.25rem;
+  border-top: 3px solid var(--home-teal);
+}
+
+.home-pillars h3 {
+  margin-bottom: 0.6rem;
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.home-pillars p {
+  line-height: 1.6;
+}
+
+.home-pillars a {
+  color: var(--home-teal);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.home-coverage {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.98rem;
+}
+
+.home-coverage strong {
+  color: #ffffff;
+}
+
+/* Contato */
+.home-contact {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.home-contact-mascot {
+  width: min(100%, 18rem);
+  justify-self: center;
+}
+
+.home .site-footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1.6rem;
+}
+
+@media (max-width: 960px) {
+  .home-groups,
+  .home-pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .home-hero {
+    padding-top: 2.5rem;
+  }
+
+  .home-hero-grid,
+  .home-contact {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .home-nav {
+    display: none;
+  }
+
+  .home-section {
+    padding: 3.5rem 0;
+  }
+
+  .home-contact-mascot {
+    width: 12rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .home-brand img {
+    width: 116px;
+  }
+
+  .home-header-cta {
+    padding: 0 0.9rem;
+  }
+}
