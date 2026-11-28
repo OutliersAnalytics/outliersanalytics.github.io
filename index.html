@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Outliers Analytics — Inteligência eleitoral com rigor estatístico</title>
-  <meta name="description" content="Dados públicos organizados para leitura eleitoral clara.">
+  <meta name="description" content="Inteligência eleitoral com rigor estatístico: dados públicos do TSE e do IBGE transformados em respostas para campanhas, até o local de votação.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
@@ -13,132 +13,152 @@
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <link rel="stylesheet" href="assets/css/theme-tokens.css">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
   <!-- Cloudflare Web Analytics: contagem de visitas sem cookies (ver privacidade.html) -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js"
     data-cf-beacon='{"token": "175d4215610542878c934f7319d0d9c6"}'></script>
 </head>
 
-<body id="inicio">
+<body id="inicio" class="home">
   <header class="site-header">
-    <div class="container header-row">
-      <nav class="site-nav" aria-label="Seções">
-        <a href="#inicio">Início</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#contato">Contato</a>
+    <div class="container header-row home-header">
+      <a class="home-brand" href="#inicio" aria-label="Outliers Analytics, início">
+        <img src="assets/images/logo-light-360.webp" width="360" height="134" alt="Outliers Analytics">
+      </a>
+      <nav class="site-nav home-nav" aria-label="Seções">
+        <a href="#perguntas">O que respondemos</a>
+        <a href="#metodo">Como trabalhamos</a>
         <a href="ajuda.html">Fontes e métodos</a>
-        <a href="privacidade.html">Privacidade</a>
       </nav>
+      <a class="button button-primary home-header-cta" href="#contato">Fale com a gente</a>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-copy">
-        <img class="brand-logo" src="assets/images/logo-light-1065.webp" width="1065" height="395"
-          alt="Outliers Analytics" fetchpriority="high">
-        <div class="hero-actions">
-          <a class="button button-primary" href="#servicos">Ver serviços</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="container">
-        <div class="story-layout">
-          <div class="story-copy">
-            <div class="section-heading section-heading-compact">
-              <h2>Outlier é quem se destaca na multidão.</h2>
-              <p>
-                Nossas soluções transformam dados públicos em decisões mais rápidas e mais confiáveis
-                para você se tornar um ponto fora da curva.
-              </p>
-            </div>
-
-            <ul class="check-list">
-              <li>Economize tempo com dados prontos para análise.</li>
-              <li>Descubra padrões e tendências que passariam despercebidos.</li>
-              <li>Tome decisões com base em evidências, não em suposições.</li>
-            </ul>
-          </div>
-
-          <figure class="story-figure">
-            <img class="section-mascot description-mascot" src="assets/images/mascote-descricao-outliers-720.webp"
-              srcset="assets/images/mascote-descricao-outliers-720.webp 720w,
-                assets/images/mascote-descricao-outliers-1344.webp 1344w"
-              sizes="(max-width: 760px) 100vw, 42rem" width="1344" height="896" loading="lazy" decoding="async"
-              alt="Mascote em destaque entre vários mascotes cinza">
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="servicos">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Serviços</p>
-        </div>
-
-        <div class="card-grid">
-          <article class="feature-card">
-            <img class="feature-mascot" src="assets/images/mascote-plataforma-eleitoral-300.webp" width="300"
-              height="274" loading="lazy" decoding="async" alt="Mascote com bandeira e megafone">
-            <h3>Plataforma eleitoral</h3>
-            <p>Painéis para acompanhar resultado, abstenção e comparação territorial.</p>
-            <ul class="feature-list">
-              <li>Leitura por município, zona ou seção</li>
-              <li>Indicadores fáceis de cruzar</li>
-              <li>Visual pronto para uso público ou interno</li>
-            </ul>
-          </article>
-
-          <article class="feature-card">
-            <img class="feature-mascot feature-mascot-purple" src="assets/images/mascote-analise-de-dados-300.webp"
-              width="300" height="274" loading="lazy" decoding="async"
-              alt="Mascote roxo observando painéis analíticos">
-            <h3>Análise de dados</h3>
-            <p>Leitura de padrão, contexto e mudança sem apressar conclusão.</p>
-            <ul class="feature-list">
-              <li>Séries históricas e recortes locais</li>
-              <li>Detecção de comportamento fora da curva</li>
-              <li>Texto direto e gráfico limpo</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contato">
-      <div class="container contact-grid">
-        <div class="contact-copy">
-          <p class="eyebrow">Contato</p>
-
-          <div class="contact-list">
-            <a class="contact-card" href="https://www.linkedin.com/company/outliersanalytics">
-              <strong>LinkedIn</strong>
-              <span>linkedin.com/company/outliersanalytics</span>
-            </a>
-            <a class="contact-card" href="https://github.com/OutliersAnalytics">
-              <strong>GitHub</strong>
-              <span>github.com/OutliersAnalytics</span>
-            </a>
-            <a class="contact-card" href="mailto:gustavofurtado2@gmail.com">
-              <strong>E-mail</strong>
-              <span>gustavofurtado2@gmail.com</span>
-            </a>
+    <section class="home-hero">
+      <div class="container home-hero-grid">
+        <div class="home-hero-copy">
+          <p class="home-eyebrow">Outlier é quem se destaca na multidão</p>
+          <h1>Inteligência eleitoral com rigor estatístico</h1>
+          <p class="home-lead">Transformamos os dados públicos do TSE e do IBGE em respostas para campanhas,
+            partidos e consultorias. Do estado inteiro até cada local de votação, e sempre dizendo o quanto
+            cada resposta é confiável.</p>
+          <div class="home-actions">
+            <a class="button button-primary" href="#contato">Peça uma demonstração</a>
+            <a class="home-link" href="#perguntas">Veja o que a plataforma responde →</a>
           </div>
         </div>
+        <figure class="home-hero-figure">
+          <img src="assets/images/mascote-descricao-outliers-720.webp"
+            srcset="assets/images/mascote-descricao-outliers-720.webp 720w,
+              assets/images/mascote-descricao-outliers-1344.webp 1344w"
+            sizes="(max-width: 860px) 100vw, 36rem" width="1344" height="896" fetchpriority="high"
+            alt="Um mascote ciano andando à frente de uma multidão de mascotes cinza">
+        </figure>
+      </div>
+    </section>
 
-        <div class="contact-visual">
-          <img class="contact-mascot" src="assets/images/mascote-contato-640.webp" width="640" height="585"
-            loading="lazy" decoding="async" alt="Mascote amarelo falando ao telefone">
+    <section class="home-section" id="perguntas">
+      <div class="container">
+        <div class="home-heading">
+          <p class="home-eyebrow">O que a plataforma responde</p>
+          <h2>Perguntas de campanha, respondidas com dados</h2>
+          <p>Cada página da plataforma responde uma pergunta. Estas são algumas delas.</p>
         </div>
+
+        <div class="home-groups">
+          <article class="home-group">
+            <img class="home-group-mascot" src="assets/images/mascote-plataforma-eleitoral-300.webp" width="300"
+              height="274" loading="lazy" decoding="async" alt="">
+            <h3>Eleitores</h3>
+            <dl>
+              <dt>Como é o meu eleitor?</dt>
+              <dd>Que fatias do eleitorado (gênero, idade, escolaridade, renda) andam junto com o voto de um
+                candidato ou partido.</dd>
+              <dt>Quem não votou?</dt>
+              <dd>Abstenção, brancos e nulos, e o perfil dos locais onde mais gente ficou em casa.</dd>
+            </dl>
+          </article>
+
+          <article class="home-group">
+            <img class="home-group-mascot" src="assets/images/mascote-analise-de-dados-300.webp" width="300"
+              height="274" loading="lazy" decoding="async" alt="">
+            <h3>Candidatos</h3>
+            <dl>
+              <dt>Onde estão os redutos eleitorais?</dt>
+              <dd>O percentual de votos de cada candidato ou partido no mapa, até o local de votação.</dd>
+              <dt>Quem devo colocar na chapa comigo?</dt>
+              <dd>Parceiros fortes onde você é fraco, que somam eleitores em vez de disputar os mesmos.</dd>
+              <dt>Onde a eleição é mais concorrida?</dt>
+              <dd>O número efetivo de candidatos e de partidos em cada lugar.</dd>
+            </dl>
+          </article>
+
+          <article class="home-group">
+            <img class="home-group-mascot" src="assets/images/mascote-simuladores-300.webp" width="300"
+              height="300" loading="lazy" decoding="async" alt="">
+            <h3>Simuladores</h3>
+            <dl>
+              <dt>Simulador de voto</dt>
+              <dd>Monte um cenário e veja o resultado com o tamanho real de cada grupo de eleitores.</dd>
+              <dt>Modelo de regressão</dt>
+              <dd>Quanto renda, escolaridade, religião e outras variáveis explicam o voto, com os testes que
+                dizem se dá para confiar.</dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-section-dark" id="metodo">
+      <div class="container">
+        <div class="home-heading">
+          <p class="home-eyebrow">Como trabalhamos</p>
+          <h2>Rigor é dizer até onde os dados vão</h2>
+        </div>
+        <div class="home-pillars">
+          <div>
+            <h3>Só dados públicos</h3>
+            <p>Bases oficiais do TSE e do IBGE, cruzadas por local de votação. Cada local é ligado ao setor
+              censitário onde fica, pela coordenada.</p>
+          </div>
+          <div>
+            <h3>Sem prometer o que não dá</h3>
+            <p>O voto é secreto. "O candidato vai bem entre as mulheres" quer dizer "vai bem onde há mais
+              eleitoras", e a plataforma escreve "provavelmente", não "com certeza".</p>
+          </div>
+          <div>
+            <h3>Métodos abertos</h3>
+            <p>Cada página informa os dados, o método e as referências. Está tudo em
+              <a href="ajuda.html">Fontes e métodos</a>.</p>
+          </div>
+        </div>
+        <p class="home-coverage"><strong>Cobertura hoje:</strong> votos e perfil do eleitorado do estado de São
+          Paulo, de 2014 a 2026, e o voto para Presidente no país inteiro.</p>
+      </div>
+    </section>
+
+    <section class="home-section" id="contato">
+      <div class="container home-contact">
+        <div>
+          <p class="home-eyebrow">Contato</p>
+          <h2>Quer ver a plataforma com os dados da sua cidade?</h2>
+          <p class="home-lead">A plataforma ainda não está aberta ao público. Escreva para a gente e marcamos uma
+            demonstração.</p>
+          <div class="home-actions">
+            <a class="button button-primary" href="mailto:contato@outliers.app.br">contato@outliers.app.br</a>
+            <a class="home-link" href="https://www.linkedin.com/company/outliersanalytics">LinkedIn →</a>
+          </div>
+        </div>
+        <img class="home-contact-mascot" src="assets/images/mascote-contato-640.webp" width="640" height="585"
+          loading="lazy" decoding="async" alt="Mascote amarelo falando ao telefone">
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-row">
-      <p>Outliers Analytics · <a href="privacidade.html">Privacidade</a></p>
+      <p>Outliers Analytics · <a href="ajuda.html">Fontes e métodos</a> · <a href="privacidade.html">Privacidade</a></p>
       <a href="#inicio">Voltar ao topo</a>
     </div>
   </footer>
