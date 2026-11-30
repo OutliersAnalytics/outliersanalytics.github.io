@@ -115,6 +115,20 @@
             com mais de 200 mil eleitores (Constituição, art. 29, II).</p>
         </article>
 
+        <article class="doc-card" id="territorio">
+          <h4>Etapa 6: como é o território?</h4>
+          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE) e renda média do responsável pelo
+            domicílio no setor censitário de cada local (IBGE, Censo 2022).</p>
+          <p><strong>Método:</strong> cada local é descrito por cinco variáveis: renda, parte do eleitorado com ensino
+            superior completo, jovens (16 a 29 anos), idosos (60 anos ou mais) e pretos e pardos. As variáveis são
+            padronizadas dentro do município (a renda em escala logarítmica) e os locais são agrupados por k-means,
+            com semente fixa, em até cinco tipos: um a cada 15 locais, e um tipo só abaixo de 30 locais. Os tipos são
+            relativos à cidade: "renda mais alta" quer dizer acima da média da cidade. O nome de cada tipo junta as
+            variáveis que mais o afastam da média, quando passam de meio desvio-padrão. Um local sem dado numa
+            variável fica na mediana da cidade nela.</p>
+          <p><strong>Referências:</strong> MacQueen (1967); Arthur e Vassilvitskii (2007).</p>
+        </article>
+
         <article class="doc-card" id="seus-votos">
           <h4>Etapa 7: onde estão os seus votos?</h4>
           <p><strong>Dados:</strong> votação por seção e locais de votação (TSE), na eleição de referência do
@@ -235,9 +249,15 @@
           <p class="eyebrow">Referências</p>
         </div>
         <ul class="doc-refs">
+          <li>Arthur, D.; Vassilvitskii, S. (2007). k-means++: the advantages of careful seeding. <em>Proceedings of
+              the 18th Annual ACM-SIAM Symposium on Discrete Algorithms</em>, 1027–1035. <a
+              href="https://dl.acm.org/doi/10.5555/1283383.1283494">doi:10.5555/1283383.1283494</a></li>
           <li>Laakso, M.; Taagepera, R. (1979). "Effective" number of parties: a measure with application to West
             Europe. <em>Comparative Political Studies</em>, 12(1), 3–27. <a
               href="https://doi.org/10.1177/001041407901200101">doi:10.1177/001041407901200101</a></li>
+          <li>MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations.
+            <em>Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability</em>, 1,
+            281–297.</li>
           <li>Moran, P. A. P. (1950). Notes on continuous stochastic phenomena. <em>Biometrika</em>, 37(1/2), 17–23. <a
               href="https://doi.org/10.2307/2332142">doi:10.2307/2332142</a></li>
           <li>Pearson, K. (1895). Note on regression and inheritance in the case of two parents. <em>Proceedings of the
