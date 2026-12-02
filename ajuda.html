@@ -117,16 +117,28 @@
 
         <article class="doc-card" id="territorio">
           <h4>Etapa 6: como é o território?</h4>
-          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE) e renda média do responsável pelo
-            domicílio no setor censitário de cada local (IBGE, Censo 2022).</p>
-          <p><strong>Método:</strong> cada local é descrito por cinco variáveis: renda, parte do eleitorado com ensino
-            superior completo, jovens (16 a 29 anos), idosos (60 anos ou mais) e pretos e pardos. As variáveis são
-            padronizadas dentro do município (a renda em escala logarítmica) e os locais são agrupados por k-means,
-            com semente fixa, em até cinco tipos: um a cada 15 locais, e um tipo só abaixo de 30 locais. Os tipos são
-            relativos à cidade: "renda mais alta" quer dizer acima da média da cidade. O nome de cada tipo junta as
-            variáveis que mais o afastam da média, quando passam de meio desvio-padrão. Um local sem dado numa
-            variável fica na mediana da cidade nela.</p>
-          <p><strong>Referências:</strong> MacQueen (1967); Arthur e Vassilvitskii (2007).</p>
+          <p><strong>Dados:</strong> malha e agregados por setor censitário (IBGE, Censo 2022) e perfil do eleitorado
+            por local de votação (TSE, só o ensino superior).</p>
+          <p><strong>Método, em dois passos.</strong> Primeiro, as <strong>áreas</strong>: setores censitários vizinhos
+            são agrupados pelo perfil de quem mora neles (renda média do responsável, em log; pretos e pardos; 60 anos
+            ou mais; 15 a 29 anos; alfabetizados entre quem tem 15 anos ou mais), padronizado dentro do município e
+            ponderado pelos moradores. O agrupamento é o de Ward com restrição de contiguidade: a cada passo se juntam
+            as duas áreas vizinhas cuja união menos aumenta a soma dos quadrados dentro das áreas, então cada área é
+            contínua no mapa. As coordenadas do setor entram como mais duas variáveis, o que deixa as áreas mais
+            compactas sem perder homogeneidade. O número de áreas cresce com a raiz da população (raiz de moradores
+            ÷ 15 mil, até 20), e uma área com menos de um quarto da média de moradores é juntada à vizinha mais
+            parecida. O nome de cada área são os até dois bairros (ou distritos) com mais moradores nela.</p>
+          <p>Depois, os <strong>tipos de bairro</strong>: as áreas são reunidas por k-means, com semente fixa, em até
+            cinco tipos, pela renda, pretos e pardos, jovens e idosos do Censo e pelo ensino superior do eleitorado dos
+            locais de votação de cada área. Um tipo pode juntar áreas de pontas diferentes da cidade. Até cinco áreas,
+            cada uma é o seu tipo; uma área só é a cidade inteira. Os tipos são relativos à cidade: "renda mais alta"
+            quer dizer acima da média da cidade. O nome de cada tipo junta as variáveis que mais o afastam da média,
+            quando passam de meio desvio-padrão.</p>
+          <p><strong>Limites:</strong> uma área resume a sua região, e dentro dela ainda há mistura. A página mostra
+            quanto da variação do perfil entre os setores fica entre as áreas (em São Paulo, 41%); o resto é
+            diferença dentro de cada área. O Censo conta onde as pessoas moram e o TSE, onde votam.</p>
+          <p><strong>Referências:</strong> Ward (1963); Lance e Williams (1967); Murtagh (1985); MacQueen (1967); Arthur
+            e Vassilvitskii (2007).</p>
         </article>
 
         <article class="doc-card" id="seus-votos">
