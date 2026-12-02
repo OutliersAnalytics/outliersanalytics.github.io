@@ -140,6 +140,32 @@
             em quantos locais está metade dos votos, a partir dos mais fortes. É contagem direta, sem estimativa.</p>
         </article>
 
+        <article class="doc-card" id="publico-alvo">
+          <h4>Etapa 8: quem é o seu eleitor?</h4>
+          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE, ano mais recente), comparecimento e
+            votação por local de votação na eleição de referência do projeto (TSE) e a meta mínima da etapa 1.</p>
+          <p><strong>Método:</strong> o eleitorado é dividido em 41 recortes de uma ou duas características: gênero,
+            faixa etária (16 a 24, 25 a 34, 35 a 44, 45 a 59 e 60 anos ou mais) e escolaridade (até o fundamental,
+            médio e superior, completo ou não). Cor/raça fica de fora porque a maior parte do eleitorado ainda não a
+            declarou ao TSE. Para cada recorte:</p>
+          <ul>
+            <li>tamanho e a parte dele que a meta mínima representa;</li>
+            <li>concentração, pelo índice de dissimilaridade (metade da soma, local a local, da diferença entre a
+              parte do recorte e a parte do eleitorado), e quanto do recorte vota nos locais onde ele pesa pelo menos
+              1,25 vez a sua média na cidade;</li>
+            <li>abstenção nos locais onde o recorte vota, ponderada por quantos eleitores dele há em cada local (o
+              TSE publica a abstenção por perfil, que ainda não está nos dados);</li>
+            <li>concorrência: a maior correlação de Pearson, local a local, entre o peso do recorte e a votação de um
+              dos 50 candidatos mais votados da eleição de referência.</li>
+          </ul>
+          <p>A sugestão é por regra: entre os recortes com até 20% do eleitorado e em que a meta cabe em até 15% deles,
+            os de melhor posição somada em concentração (maior), abstenção (maior) e concorrência (menor), sem repetir
+            uma característica. Tamanho, concentração e locais são contagem direta. A concorrência é inferência
+            ecológica: mostra quem foi bem onde o recorte pesa, não em quem o recorte votou, e aparece sempre como
+            estimativa.</p>
+          <p><strong>Referências:</strong> Duncan e Duncan (1955); Pearson (1895); Robinson (1950).</p>
+        </article>
+
         <h3 class="doc-group">Eleitores</h3>
 
         <article class="doc-card" id="perfil-eleitorado">
@@ -253,6 +279,9 @@
           <li>Arthur, D.; Vassilvitskii, S. (2007). k-means++: the advantages of careful seeding. <em>Proceedings of
               the 18th Annual ACM-SIAM Symposium on Discrete Algorithms</em>, 1027–1035. <a
               href="https://dl.acm.org/doi/10.5555/1283383.1283494">doi:10.5555/1283383.1283494</a></li>
+          <li>Duncan, O. D.; Duncan, B. (1955). A methodological analysis of segregation indexes. <em>American
+              Sociological Review</em>, 20(2), 210–217. <a
+              href="https://doi.org/10.2307/2088328">doi:10.2307/2088328</a></li>
           <li>Laakso, M.; Taagepera, R. (1979). "Effective" number of parties: a measure with application to West
             Europe. <em>Comparative Political Studies</em>, 12(1), 3–27. <a
               href="https://doi.org/10.1177/001041407901200101">doi:10.1177/001041407901200101</a></li>
