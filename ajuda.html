@@ -246,58 +246,23 @@
 
         <article class="doc-card" id="onde-fazer-campanha">
           <h4>Etapa 11: onde fazer campanha?</h4>
-          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE, ano mais recente), comparecimento e
-            votação por local na eleição de referência, endereço dos locais.</p>
-          <p><strong>Método:</strong> cada local recebe uma classe. <em>Conquistar</em>: o público da etapa 8 pesa no
-            local pelo menos 1,25 vez o que pesa na cidade; em jogo, o público que vota, menos a parte dos votos válidos
-            que os adversários diretos (correlação de 0,3 ou mais na etapa 9) levaram ali. <em>Mobilizar</em>: o mesmo,
-            com abstenção pelo menos 5 pontos acima da da cidade; em jogo, o público que não votou. <em>Defender</em>
-            (só para quem já concorreu): a votação própria no local é pelo menos 1,25 vez a sua média na cidade; em
-            jogo, esses votos. <em>Deixar de lado</em>: o resto. A soma dos votos em jogo é comparada com a meta da
+          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE, ano mais recente), comparecimento
+            por perfil do eleitor e por local de votação na eleição de referência do projeto (TSE) e a meta mínima da
             etapa 1.</p>
-          <p><strong>Limites:</strong> os votos em jogo são ordens de grandeza para comparar locais, não previsão: o voto
-            é secreto, e o público é contado pelo perfil do eleitorado, não por quem vota em quem.</p>
-        </article>
-
-        <article class="doc-card" id="seus-votos">
-          <h4>Etapa 7: onde estão os seus votos?</h4>
-          <p><strong>Dados:</strong> votação por seção e locais de votação (TSE), na eleição de referência do
-            projeto.</p>
-          <p><strong>Método:</strong> soma dos votos da candidatura anterior em cada local de votação. A etapa é só
-            para quem já concorreu: para quem nunca concorreu, o roteiro não põe a votação de outra pessoa no lugar e
-            parte do eleitorado. No mapa, o
-            tamanho é o número de votos e a cor, a parte dos votos do local que foi para a campanha. A conclusão conta
-            em quantos locais está metade dos votos, a partir dos mais fortes. É contagem direta, sem estimativa.</p>
-        </article>
-
-        <article class="doc-card" id="publico-alvo">
-          <h4>Etapa 8: quem é o seu eleitor?</h4>
-          <p><strong>Dados:</strong> perfil do eleitorado por local de votação (TSE, ano mais recente), comparecimento e
-            votação por local de votação na eleição de referência do projeto (TSE) e a meta mínima da etapa 1.</p>
-          <p><strong>Método:</strong> o eleitorado é dividido em 41 recortes de uma ou duas características: gênero,
-            faixa etária (16 a 24, 25 a 34, 35 a 44, 45 a 59 e 60 anos ou mais) e escolaridade (até o fundamental,
-            médio e superior, completo ou não). Cor/raça fica de fora porque a maior parte do eleitorado ainda não a
-            declarou ao TSE. Para cada recorte:</p>
-          <ul>
-            <li>tamanho e a parte dele que a meta mínima representa;</li>
-            <li>concentração, pelo índice de dissimilaridade (metade da soma, local a local, da diferença entre a
-              parte do recorte e a parte do eleitorado), e quanto do recorte vota nos locais onde ele pesa pelo menos
-              1,25 vez a sua média na cidade;</li>
-            <li>abstenção do próprio recorte na eleição de referência, do comparecimento por perfil do eleitor que o
-              TSE publica por município (onde esse dado não foi carregado, a abstenção dos locais onde o recorte vota,
-              ponderada por quantos eleitores dele há em cada local);</li>
-            <li>concorrência: a maior correlação de Pearson, local a local, entre o peso do recorte e a votação de um
-              dos 50 candidatos mais votados da eleição de referência.</li>
-          </ul>
-          <p>A sugestão é por regra. Viáveis são os recortes com até 20% do eleitorado e em que a meta cabe em até 15%
-            deles. Cada viável ganha uma nota de 0 a 100 em cada critério, a sua posição entre os viáveis (100 o
-            melhor): concentração (maior é melhor), abstenção (maior é melhor) e concorrência (menor é melhor). A nota
-            final é a média das três, e a lista vem da maior para a menor. Sugeridos são os três de maior nota,
-            pulando um recorte que divide mais da metade dos eleitores com um já sugerido. Posição, e não o valor de
-            cada medida, porque as três não têm escala comum. Tamanho, concentração e locais são contagem direta. A concorrência é inferência
-            ecológica: mostra quem foi bem onde o recorte pesa, não em quem o recorte votou, e aparece sempre como
-            estimativa.</p>
-          <p><strong>Referências:</strong> Duncan e Duncan (1955); Pearson (1895); Robinson (1950).</p>
+          <p><strong>O que a página mostra:</strong> o eleitorado em barras por gênero, faixa etária (16 a 24, 25 a 34,
+            35 a 44, 45 a 59 e 60 anos ou mais) e escolaridade (até o fundamental, médio e superior, completo ou não):
+            cada barra é a parte do eleitorado no grupo e, embaixo, quanto dele faltou à eleição de referência. O
+            público é montado tocando nas barras, com uma ou duas características. Cor/raça fica de fora porque a maior
+            parte do eleitorado ainda não a declarou ao TSE. Tudo é contagem direta: a abstenção de cada grupo vem do
+            comparecimento por perfil que o TSE publica por município (onde esse dado não foi carregado, da abstenção
+            dos locais onde o grupo vota, ponderada por quantos eleitores dele há em cada um). O mapa mostra quantos
+            eleitores do público votam em cada local.</p>
+          <p><strong>A sugestão</strong> é por regra. Entre os públicos de até 20% do eleitorado e em que a meta cabe em
+            até 15% deles, o app escolhe o que melhor junta dois critérios: mais abstenção (quem falta é quem a campanha
+            pode trazer) e mais concentração (quem vota em poucos locais é mais fácil de alcançar). A concentração é o
+            índice de dissimilaridade: metade da soma, local a local, da diferença entre a parte do público e a parte do
+            eleitorado. Cada critério vira a posição do público entre os viáveis, e vale a média das duas posições.</p>
+          <p><strong>Referências:</strong> Duncan e Duncan (1955).</p>
         </article>
 
         <h3 class="doc-group">Eleitores</h3>
